@@ -15,7 +15,7 @@ format:
 ```{=html}
 
 <!-- Full-width Banner Section -->
-<div style="
+<div class="home-banner" style="
   position: relative;
   width: 100vw;
   height: 650px;
@@ -39,7 +39,7 @@ format:
   >
 
   <!-- Indigo gradient extending upward -->
-  <div style="
+  <div class="home-banner-overlay" style="
     position: absolute;
     inset: 0;
     background: linear-gradient(
@@ -52,7 +52,7 @@ format:
   "></div>
 
   <!-- Text content at the bottom -->
-  <div style="
+  <div class="home-banner-content" style="
     position: absolute;
     top: 0;
     left: 0;
@@ -66,7 +66,7 @@ format:
     color: #ffffff;
   ">
 
-    <div style="
+    <div class="home-banner-title" style="
       margin-bottom: 0.5rem;
       font-size: 1.8rem;
       line-height: 1.2;
@@ -104,16 +104,16 @@ format:
 ```{=html}
 
 <!-- Full-width Spotlight Section -->
-<div style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
+<div class="home-section home-spotlight" style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
 
   <!-- Title (HTML, not markdown) to avoid anchor icon -->
   <div style="color: #1B153E; text-transform: uppercase; font-weight: bold; font-size: 1.75rem; margin-bottom: 2rem;">SPOTLIGHT</div>
 
-  <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+  <div class="home-tile-grid" style="display: flex; flex-wrap: wrap; gap: 2rem;">
 
         <!-- Tile 1: Syphilis -->
     <a class="home-tile" href="https://doi.org/10.1128/jcm.00982-25" target="_blank" style="flex: 1; min-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s;" 
+      <div style="display: flex; flex-direction: column; height: 100%; border-radius: 0; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s;" 
         onmouseover="this.style.transform='scale(1.02)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.12)'" 
         onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 6px 16px rgba(0,0,0,0.08)'">
         <img src="sst1.png" alt="Syphilis self-testing" style="width: 100%; height: 230px; object-fit: cover;">
@@ -126,7 +126,7 @@ format:
     
     <!-- Tile 2: ACCORD Review -->
     <a class="home-tile" href="https://doi.org/10.1016/j.jacig.2025.100522" target="_blank" style="flex: 1; min-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s;" 
+      <div style="display: flex; flex-direction: column; height: 100%; border-radius: 0; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s;" 
         onmouseover="this.style.transform='scale(1.02)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.12)'" 
         onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 6px 16px rgba(0,0,0,0.08)'">
         <img src="vaccine_hesitancy.png" alt="Update on COVID-19 vaccine hesitancy" style="width: 100%; height: 230px; object-fit: cover;">
@@ -139,7 +139,7 @@ format:
     
     <!-- Tile 3: Anaphylaxis -->
     <a class="home-tile" href="https://doi.org/10.1111/cea.70028" target="_blank" style="flex: 1; min-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s;" 
+      <div style="display: flex; flex-direction: column; height: 100%; border-radius: 0; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s;" 
         onmouseover="this.style.transform='scale(1.02)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.12)'" 
         onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 6px 16px rgba(0,0,0,0.08)'">
         <img src="idx.png" alt="Anaphylaxis Research" style="width: 100%; height: 230px; object-fit: cover;">
@@ -158,49 +158,27 @@ format:
 ```{=html}
 
 <!-- Full-width News and Stories Section -->
-<div style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
+<div class="home-section" style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
 
 <!-- Section Header and Button -->
-<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap;">
+<div class="home-section-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap;">
 
   <h2 style="color: #1B153E; font-weight: bold; margin: 0; border: none;">
     NEWS AND STORIES
   </h2>
   
-  <a
-  href="blog.qmd"
-  style="
-    background-color: white;
-    border: 2px solid #1B153E;
-    padding: 0.6rem 1.2rem;
-    text-decoration: none;
-    color: #1B153E;
-    font-weight: bold;
-    border-radius: 6px;
-    transition:
-      background-color 0.3s ease,
-      color 0.3s ease;
-  "
-  onmouseover="
-    this.style.backgroundColor='#1B153E';
-    this.style.color='white';
-  "
-  onmouseout="
-    this.style.backgroundColor='white';
-    this.style.color='#1B153E';
-  "
->
-  View more stories
-</a>
+  <a href="blog.qmd" class="home-section-button">
+    View more stories
+  </a>
 
 </div>
 
   <!-- News Cards -->
-  <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+  <div class="home-tile-grid" style="display: flex; flex-wrap: wrap; gap: 2rem;">
 
     <!-- Blog Tile -->
     <a class="home-tile" href="anaphylaxis-adrenaline-access.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -220,7 +198,7 @@ format:
 
     <!-- Blog Tile -->
     <a class="home-tile" href="syphilis-self-testing.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -240,7 +218,7 @@ format:
 
     <!-- Blog Tile -->
     <a class="home-tile" href="sti-talk.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -260,7 +238,7 @@ format:
 
     <!-- Blog Tile -->
     <a class="home-tile" href="my-way-to-public-health.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -280,7 +258,7 @@ format:
     
         <!-- Mpox Tile -->
     <a class="home-tile" href="https://nccid.ca/debrief/mpox/" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -302,7 +280,7 @@ format:
     <a class="home-tile" href="https://www.physiciansweekly.com/exploring-the-relationship-between-maternal-infant-bonding-and-infantile-atopic-dermatitis-a-mixed-methods-study/" 
        target="_blank"
        style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -328,46 +306,24 @@ format:
 ```{=html}
 
 <!-- Full-width Research section -->
-<div style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
+<div class="home-section" style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
 
   <!-- Section Header and Button -->
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap;">
+  <div class="home-section-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap;">
     <h2 style="color: #1B153E; font-weight: bold; margin: 0; border: none;">MY RESEARCH</h2>
     
-    <a
-  href="research.qmd"
-  style="
-    background-color: white;
-    border: 2px solid #1B153E;
-    padding: 0.6rem 1.2rem;
-    text-decoration: none;
-    color: #1B153E;
-    font-weight: bold;
-    border-radius: 6px;
-    transition:
-      background-color 0.3s ease,
-      color 0.3s ease;
-  "
-  onmouseover="
-    this.style.backgroundColor='#1B153E';
-    this.style.color='white';
-  "
-  onmouseout="
-    this.style.backgroundColor='white';
-    this.style.color='#1B153E';
-  "
->
-  Learn more about my work
-</a>
+    <a href="research.qmd" class="home-section-button">
+      Learn more about my work
+    </a>
 
   </div>
 
   <!-- Research Theme Cards -->
-  <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+  <div class="home-tile-grid" style="display: flex; flex-wrap: wrap; gap: 2rem;">
 
     <!-- Theme Tile -->
     <a class="home-tile" href="sti.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -387,7 +343,7 @@ format:
 
     <!-- Theme Tile -->
     <a class="home-tile" href="diagnostics.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -407,7 +363,7 @@ format:
 
     <!-- Theme Tile -->
     <a class="home-tile" href="tuberculosis.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -426,7 +382,7 @@ format:
 
     <!-- Mpox -->
     <a class="home-tile" href="mpox.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -445,7 +401,7 @@ format:
     
    <!-- Anaphylaxis -->
     <a class="home-tile" href="anaphylaxis.qmd" style="flex: 1; min-width: 280px; max-width: 300px; text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
+      <div style="display: flex; flex-direction: column; height: 100%; border: 1px solid #eee; border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.02)'" 
         onmouseout="this.style.transform='scale(1)'">
 
@@ -470,11 +426,174 @@ format:
 ```{=html}
 
 <!-- Keep Exploring Section -->
-<div style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
+<style>
+#quarto-document-content .home-banner,
+#quarto-document-content .home-section,
+#quarto-document-content .home-section * {
+  box-sizing: border-box;
+}
+
+#quarto-document-content .home-section-header {
+  gap: 1rem 1.5rem;
+}
+
+#quarto-document-content .home-section-header > h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#quarto-document-content .home-section-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+  background-color: #1B153E;
+  border: 2px solid #1B153E;
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  border-radius: 0;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+#quarto-document-content .home-section-button:hover,
+#quarto-document-content .home-section-button:focus-visible {
+  background-color: #DE2221;
+  border-color: #DE2221;
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-thickness: auto;
+  text-underline-offset: 3px;
+}
+
+#quarto-document-content .home-section-button:focus-visible {
+  outline: 2px solid #1B153E;
+  outline-offset: 3px;
+}
+
+#quarto-document-content .explore-button {
+  border-radius: 0;
+}
+
+/* Narrow screens: fit the available width without sideways scrolling. */
+@media (max-width: 767px) {
+  #quarto-document-content .home-section {
+    padding: 2rem 1rem !important;
+  }
+
+  #quarto-document-content .home-section-header {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  #quarto-document-content .home-tile-grid {
+    flex-direction: column;
+    gap: 1.5rem !important;
+  }
+
+  #quarto-document-content .home-tile {
+    flex: 0 1 auto !important;
+    width: 100%;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow-wrap: anywhere;
+  }
+
+  #quarto-document-content .home-tile img {
+    display: block;
+    max-width: 100%;
+  }
+
+  #quarto-document-content .home-section-button,
+  #quarto-document-content .explore-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.75rem 1rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  #quarto-document-content .home-explore-links {
+    flex-direction: column;
+    gap: 1rem !important;
+  }
+
+  /* Keep banner text in normal flow so larger text cannot be clipped. */
+  #quarto-document-content .home-banner {
+    height: auto !important;
+    min-height: 24rem;
+    min-height: clamp(24rem, 70svh, 32rem);
+    display: grid;
+  }
+
+  #quarto-document-content .home-banner > img {
+    position: absolute;
+    inset: 0;
+  }
+
+  #quarto-document-content .home-banner-content {
+    position: relative !important;
+    inset: auto !important;
+    height: auto !important;
+    min-width: 0;
+    padding: 10rem 1rem 1.5rem !important;
+    overflow-wrap: anywhere;
+  }
+
+  #quarto-document-content .home-banner-title {
+    font-size: clamp(1.5rem, 5vw, 1.8rem) !important;
+  }
+
+  #quarto-document-content .home-banner-overlay {
+    background: linear-gradient(to top, rgba(27, 21, 62, 0.98), rgba(27, 21, 62, 0.65) 60%, rgba(27, 21, 62, 0.1)) !important;
+  }
+
+  #quarto-document-content .home-banner-content > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    max-width: 100%;
+  }
+}
+
+/* Touch screens should not retain the mouse hover enlargement. */
+@media (hover: none), (pointer: coarse) {
+  #quarto-document-content .home-tile > div {
+    transform: none !important;
+  }
+
+  #quarto-document-content .home-spotlight .home-tile > div {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #quarto-document-content .home-tile > div {
+    transform: none !important;
+    transition: none !important;
+  }
+
+  #quarto-document-content .home-section-button,
+  #quarto-document-content .explore-button {
+    transition: none !important;
+  }
+}
+</style>
+
+<div class="home-section" style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff;">
 
   <h2 style="text-transform: uppercase; font-weight: bold; color: #1B153E; text-align: left; margin-bottom: 2rem; border: none;">KEEP EXPLORING</h2>
 
-  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; max-width: 1200px; margin: 0 auto;">
+  <div class="home-explore-links" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; max-width: 1200px; margin: 0 auto;">
 
     <a href="about.html" class="explore-button">About Me</a>
     <a href="research.html" class="explore-button">My Research</a>

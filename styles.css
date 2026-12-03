@@ -52,7 +52,7 @@ body > main {
 .navbar .nav-link {
   color: white;
   padding: 0.5rem 1rem;
-  border-radius: 0.25rem;
+  border-radius: 0;
   transition: background-color 0.3s ease;
 }
 
@@ -64,6 +64,23 @@ body > main {
 /* Navbar brand */
 .navbar .navbar-brand {
   color: white;
+  font-size: 1rem;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Keep the brand link clickable without an underline. */
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus-visible {
+  text-decoration: none !important;
+}
+
+/* Preserve the desktop brand's original left spacing. */
+@media (min-width: 992px) {
+  .navbar .navbar-brand {
+    margin-left: 1rem;
+    margin-right: 0;
+  }
 }
 
 /* ==========================================================
@@ -92,6 +109,7 @@ body a:hover {
 
 /* Full-width */
 .custom-footer {
+  box-sizing: border-box;
   width: 100vw;
   margin-left: calc(-50vw + 50%);
   background-color: #1B153E;
@@ -152,7 +170,7 @@ body a:hover {
 /* TEXT */
 .footer-tagline {
   margin: 0.8rem 0;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   white-space: nowrap;
 }
 
@@ -168,7 +186,7 @@ body a:hover {
   background-color: #DE2221;
   border: 1px solid #DE2221;
   padding: 0.6rem 1.4rem;
-  border-radius: 6px;
+  border-radius: 0;
   color: white !important;
   text-decoration: none;
   font-weight: 700;
@@ -198,17 +216,68 @@ body a:hover {
 }
 
 /* MOBILE */
-@media (max-width: 768px) {
+@media (max-width: 991.98px) {
+  .custom-footer {
+    padding: 2.5rem 1rem;
+  }
+
+  .custom-footer * {
+    box-sizing: border-box;
+  }
+
   .footer-inner {
     flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .footer-left,
+  .footer-col {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding-top: 0;
+    overflow-wrap: anywhere;
   }
 
   .footer-spacer {
     display: none;
   }
 
-  .footer-tagline {
+  .footer-tagline,
+  .footer-copy {
     white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-logo {
+    height: 44px;
+    width: auto;
+    flex-shrink: 0;
+  }
+
+  .footer-name {
+    min-width: 0;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .footer-col a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
   }
 }
 
@@ -233,6 +302,18 @@ body a:hover {
 .explore-button:hover {
   background-color: #DE2221;
   color: white;
+}
+
+@media (max-width: 768px) {
+  .explore-button {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.75rem 1rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 }
 
 /* ==========================================================
@@ -283,11 +364,124 @@ main.content,
   padding-top: 80px;
 }
 
-@media (max-width: 768px) {
-  main.content,
-  .page-content,
-  #quarto-content {
-    padding-top: 100px;
+/* Quarto's default navbar collapses below 992px (the lg breakpoint). */
+@media (max-width: 991.98px) {
+  /* Quarto fixes the parent header and measures it to offset the page.
+     Keep the navbar inside that header's normal flow on smaller screens. */
+  #quarto-header > .navbar {
+    position: relative;
+    top: auto;
+    left: auto;
+    padding: 0.5rem 0.75rem;
+  }
+
+  #quarto-header .navbar-container {
+    padding-left: 0;
+    padding-right: 0;
+    gap: 0.5rem;
+  }
+
+  .navbar .navbar-brand-container {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: calc(100% - 104px);
+  }
+
+  .navbar .navbar-brand-container a {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .navbar .navbar-brand-container .navbar-brand {
+    overflow: visible;
+    text-overflow: clip;
+  }
+
+  /* Override the inline 60px logo height in the current navbar title. */
+  .navbar .navbar-brand-container img {
+    height: 40px !important;
+    max-height: 40px;
+    width: auto;
+    flex-shrink: 0;
+  }
+
+  .navbar .navbar-brand-container span {
+    min-width: 0;
+    font-size: clamp(0.85rem, 2.8vw, 1rem);
+    line-height: 1.3;
+    letter-spacing: 0.04em !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .navbar .navbar-toggler,
+  .navbar #quarto-search .aa-DetachedSearchButton {
+    min-width: 44px;
+    min-height: 44px;
+    flex-shrink: 0;
+  }
+
+  .navbar .navbar-collapse {
+    flex-basis: 100%;
+    min-width: 0;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .navbar .navbar-collapse.show {
+    max-height: calc(100vh - 7rem);
+    max-height: max(44px, calc(100dvh - 7rem));
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    padding-bottom: 0.5rem;
+  }
+
+  .navbar .navbar-nav {
+    width: 100%;
+    margin-left: 0 !important;
+    align-items: stretch;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .navbar .navbar-nav > .nav-item {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .navbar .nav-link,
+  .navbar .dropdown-item {
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0.65rem 0.75rem;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .navbar .dropdown-menu {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Header clearance comes from Quarto's body offset. Apply content
+     spacing once, rather than adding it to nested containers. */
+  #quarto-header ~ #quarto-content {
+    padding-top: 0;
+  }
+
+  #quarto-header ~ #quarto-content .page-content {
+    padding-top: 0;
+  }
+
+  #quarto-header ~ #quarto-content main.content {
+    padding-top: 2rem;
+  }
+
+  /* Align the homepage banner with the new mobile content spacing. */
+  #quarto-header ~ #quarto-content .home-banner {
+    margin-top: -2rem !important;
   }
 }
 
@@ -298,6 +492,19 @@ main.content,
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .navbar,
+  .navbar .nav-link,
+  .explore-button,
+  .footer-cta {
+    transition: none;
+  }
 }
 
 /* ==========================================================
