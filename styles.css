@@ -217,8 +217,11 @@ body a:hover {
 
 /* MOBILE */
 @media (max-width: 991.98px) {
-  .custom-footer {
-    padding: 2rem 1rem;
+  /* Quarto resets padding on direct children of #quarto-content.
+     This selector keeps the intended footer inset on mobile. */
+  .custom-footer,
+  #quarto-content > .custom-footer {
+    padding: 3rem 1.25rem;
   }
 
   .custom-footer * {
@@ -228,7 +231,7 @@ body a:hover {
   .footer-inner {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem 1rem;
+    gap: 2rem 1.25rem;
     width: 100%;
     min-width: 0;
   }
@@ -251,7 +254,7 @@ body a:hover {
   }
 
   .footer-logo-row {
-    margin-bottom: 0.75rem;
+    margin: 0 0 1rem;
   }
 
   .footer-tagline,
@@ -261,13 +264,13 @@ body a:hover {
   }
 
   .footer-tagline {
-    margin: 0.5rem 0;
-    line-height: 1.45;
+    margin: 0 0 0.75rem;
+    line-height: 1.5;
   }
 
   .footer-copy {
-    margin: 0.5rem 0 1rem;
-    line-height: 1.45;
+    margin: 0 0 1.25rem;
+    line-height: 1.5;
   }
 
   .footer-logo {
@@ -294,18 +297,17 @@ body a:hover {
   }
 
   .footer-heading {
-    min-height: 2.8em;
-    margin-bottom: 0.25rem;
+    min-height: 0;
+    margin: 0 0 0.5rem;
     font-size: 0.9rem;
     line-height: 1.4;
   }
 
   .footer-col a {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
+    display: block;
+    min-height: 28px;
     margin-bottom: 0;
-    padding: 0.4rem 0;
+    padding: 0.2rem 0;
     font-size: 0.9rem;
     line-height: 1.4;
   }
