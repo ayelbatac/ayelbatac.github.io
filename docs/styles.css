@@ -104,7 +104,7 @@ body a:hover {
 }
 
 /* ==========================================================
-   FINAL FOOTER — CORRECT + STABLE
+   FOOTER
    ========================================================== */
 
 /* Full-width */
@@ -218,7 +218,7 @@ body a:hover {
 /* MOBILE */
 @media (max-width: 991.98px) {
   .custom-footer {
-    padding: 2.5rem 1rem;
+    padding: 2rem 1rem;
   }
 
   .custom-footer * {
@@ -226,8 +226,9 @@ body a:hover {
   }
 
   .footer-inner {
-    flex-direction: column;
-    gap: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
     width: 100%;
     min-width: 0;
   }
@@ -241,14 +242,32 @@ body a:hover {
     overflow-wrap: anywhere;
   }
 
+  .footer-left {
+    grid-column: 1 / -1;
+  }
+
   .footer-spacer {
     display: none;
+  }
+
+  .footer-logo-row {
+    margin-bottom: 0.75rem;
   }
 
   .footer-tagline,
   .footer-copy {
     white-space: normal;
     overflow-wrap: anywhere;
+  }
+
+  .footer-tagline {
+    margin: 0.5rem 0;
+    line-height: 1.45;
+  }
+
+  .footer-copy {
+    margin: 0.5rem 0 1rem;
+    line-height: 1.45;
   }
 
   .footer-logo {
@@ -274,10 +293,32 @@ body a:hover {
     text-align: center;
   }
 
+  .footer-heading {
+    min-height: 2.8em;
+    margin-bottom: 0.25rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
   .footer-col a {
     display: flex;
     align-items: center;
     min-height: 44px;
+    margin-bottom: 0;
+    padding: 0.4rem 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+}
+
+/* A single column remains available at very narrow or zoomed widths. */
+@media (max-width: 319.98px) {
+  .footer-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-heading {
+    min-height: 0;
   }
 }
 
