@@ -88,35 +88,6 @@ ul.task-list li input[type="checkbox"] {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="styles.css">
 <link rel="canonical" href="https://ayelbatac.github.io/thank-you">
@@ -217,25 +188,101 @@ window.Quarto = {
 </header>
 
 
-<section id="message-received" class="level2" style="margin-top: 3.5rem;">
-<h2 class="anchored" data-anchor-id="message-received">✅ Message Received</h2>
-<p>Thank you for reaching out.</p>
-<p>Your message has been received successfully. I will review it and get back to you within 24–48 hours.</p>
+<section class="thank-you-page" aria-labelledby="message-received-title">
+  <p class="thank-you-label">CONTACT</p>
+
+  <h1 id="message-received-title">Message received</h1>
+
+  <p class="thank-you-message">
+    Thank you for reaching out. I’ll review your message and get back to you within
+    <strong>24–48 hours</strong>.
+  </p>
+
+  <a href="./" class="thank-you-home">Return home</a>
 </section>
 
-<!-- Back to Home Section -->
-<div style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff; text-align: center;">
+<style>
+  .thank-you-page {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 38rem;
+    padding: clamp(1.5rem, 4vw, 3.5rem) 0 3rem;
+    color: #1B153E;
+    text-align: left;
+  }
 
-  <div style="display: flex; justify-content: center; max-width: 1200px; margin: 0 auto;">
+  .thank-you-page .thank-you-label {
+    margin: 0 0 1rem;
+    color: #DE2221;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+  }
 
-    <a href="./" class="explore-button">Return Home</a>
+  .thank-you-page h1 {
+    margin: 0 0 1.25rem;
+    padding: 0;
+    border: none;
+    color: #1B153E;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 600;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
 
-  </div>
+  .thank-you-page .thank-you-message {
+    margin: 0;
+    max-width: 34rem;
+    color: #1B153E;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
 
-</div>
+  .thank-you-page strong {
+    font-weight: 600;
+  }
 
-<p><span class="math inline">\(~\)</span></p>
-<p><span class="math inline">\(~\)</span></p>
+  .thank-you-page .thank-you-home {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    max-width: 100%;
+    margin-top: 1.75rem;
+    padding: 0.4rem 1rem;
+    border: none;
+    border-radius: 0;
+    background-color: #1B153E;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease;
+  }
+
+  .thank-you-page .thank-you-home:hover,
+  .thank-you-page .thank-you-home:focus-visible {
+    background-color: #DE2221;
+    color: #ffffff;
+    text-decoration: underline !important;
+    text-underline-offset: 3px;
+  }
+
+  .thank-you-page .thank-you-home:focus-visible {
+    outline: 2px solid #1B153E;
+    outline-offset: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .thank-you-page .thank-you-home {
+      transition: none;
+    }
+  }
+</style>
 
 
 

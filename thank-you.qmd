@@ -5,38 +5,106 @@ canonical-url: https://ayelbatac.github.io/thank-you
 description: "Confirmation that your message has been successfully submitted."
 listing: false
 search: false
-
 format:
   html:
     toc: false
     anchor-links: false
 ---
 
-<div style="margin-top: 3.5rem;">
-
-## ✅ Message Received
-
-Thank you for reaching out.
-
-Your message has been received successfully. I will review it and get back to you within 24–48 hours.
-
-</div>
-
 ```{=html}
+<section class="thank-you-page" aria-labelledby="message-received-title">
+  <p class="thank-you-label">CONTACT</p>
 
-<!-- Back to Home Section -->
-<div style="width: 100vw; margin-left: calc(-50vw + 50%); padding: 3rem 2rem; background-color: #ffffff; text-align: center;">
+  <h1 id="message-received-title">Message received</h1>
 
-  <div style="display: flex; justify-content: center; max-width: 1200px; margin: 0 auto;">
+  <p class="thank-you-message">
+    Thank you for reaching out. I’ll review your message and get back to you within
+    <strong>24–48 hours</strong>.
+  </p>
 
-    <a href="/" class="explore-button">Return Home</a>
+  <a href="/" class="thank-you-home">Return home</a>
+</section>
 
-  </div>
+<style>
+  .thank-you-page {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 38rem;
+    padding: clamp(1.5rem, 4vw, 3.5rem) 0 3rem;
+    color: #1B153E;
+    text-align: left;
+  }
 
-</div>
+  .thank-you-page .thank-you-label {
+    margin: 0 0 1rem;
+    color: #DE2221;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+  }
 
+  .thank-you-page h1 {
+    margin: 0 0 1.25rem;
+    padding: 0;
+    border: none;
+    color: #1B153E;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 600;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  .thank-you-page .thank-you-message {
+    margin: 0;
+    max-width: 34rem;
+    color: #1B153E;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .thank-you-page strong {
+    font-weight: 600;
+  }
+
+  .thank-you-page .thank-you-home {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    max-width: 100%;
+    margin-top: 1.75rem;
+    padding: 0.4rem 1rem;
+    border: none;
+    border-radius: 0;
+    background-color: #1B153E;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease;
+  }
+
+  .thank-you-page .thank-you-home:hover,
+  .thank-you-page .thank-you-home:focus-visible {
+    background-color: #DE2221;
+    color: #ffffff;
+    text-decoration: underline !important;
+    text-underline-offset: 3px;
+  }
+
+  .thank-you-page .thank-you-home:focus-visible {
+    outline: 2px solid #1B153E;
+    outline-offset: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .thank-you-page .thank-you-home {
+      transition: none;
+    }
+  }
+</style>
 ```
-
-$~$
-
-$~$
