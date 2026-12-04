@@ -252,14 +252,14 @@ window.Quarto = {
 <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-top: 1.5rem;">
 
   <!-- Infographic Image -->
-  <div style="flex: 0 0 400px;">
+  <div style="flex: 0 1 400px; min-width: 0; max-width: 100%;">
     <a href="https://doi.org/10.1128/jcm.00982-25" target="_blank" rel="noopener noreferrer">
-      <img src="jcm.jpeg" alt="Journal of Clinical Microbiology" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+      <img src="jcm.jpeg" alt="Journal of Clinical Microbiology" class="diagnostics-publication-image">
     </a>
   </div>
 
   <!-- Publication Description -->
-  <div style="flex: 1; min-width: 250px;">
+  <div style="flex: 1 1 250px; min-width: 0; overflow-wrap: anywhere;">
 
     <!-- Title -->
     <h3 style="font-weight: 600; color: #1B153E; margin: 0 0 1rem 0; font-size: 1.05rem;" class="anchored">
@@ -270,12 +270,13 @@ window.Quarto = {
 
     <!-- Description -->
     <p>
-      This Editor’s Pick article in the <i>Journal of Clinical Microbiology</i> examines how syphilis self-testing could expand diagnostic access for people underserved by conventional facility-based services. Drawing on emerging evidence and lessons from HIV self-testing, the article explores how community-based approaches can support wider adoption while maintaining clear referral pathways for confirmatory testing and treatment. It also examines the importance of integrating self-testing into existing health systems to support syphilis surveillance and prevention.
+      This Editor’s Pick article in the <a class="blog-source-link" href="https://journals.asm.org/journal/jcm" target="_blank" rel="noopener noreferrer"><span class="blog-link-text">Journal of Clinical Microbiology</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a> examines how syphilis self-testing could expand diagnostic access for people underserved by conventional facility-based services. Drawing on emerging evidence and lessons from HIV self-testing, the article explores how community-based approaches can support wider adoption while maintaining clear referral pathways for confirmatory testing and treatment. It also examines the importance of integrating self-testing into existing health systems to support syphilis surveillance and prevention.
     </p>
     
 <div style="margin-top: 1rem; margin-bottom: 1rem;">
   <a href="https://doi.org/10.1128/jcm.00982-25" target="_blank" rel="noopener noreferrer" class="explore-button" style="
        flex: 0 0 auto;
+       border-radius: 0;
        padding: 0.4rem 1rem !important;
        font-size: 0.9rem !important;
        width: auto !important;
@@ -289,7 +290,7 @@ window.Quarto = {
 </div>
 
     <!-- Citation -->
-    <p style="font-size: 0.70rem;">
+    <p class="diagnostics-publication-citation">
       <a href="https://doi.org/10.1128/jcm.00982-25" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1B153E;" onmouseover="this.style.color='#DE2221'" onmouseout="this.style.color='#1B153E'">
         <strong>Batac ALR</strong>, Marks M, Tucker JD, Peeling RW. Syphilis self-testing and implications for syphilis control and prevention. J Clin Microbiol. 2025 Dec 17;63(12):e0098225. doi: 10.1128/jcm.00982-25.
       </a>
@@ -304,6 +305,41 @@ window.Quarto = {
 <style>
   h1, h2, h3, p {
     color: #1B153E;
+  }
+
+  .diagnostics-publication-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .diagnostics-publication-image:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  .diagnostics-publication-citation {
+    font-size: 0.70rem;
+  }
+
+  @media (max-width: 768px) {
+    .diagnostics-publication-citation {
+      font-size: 0.8rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .diagnostics-publication-image {
+      transition: none;
+    }
+
+    .diagnostics-publication-image:hover {
+      transform: none;
+    }
   }
 
   /* Dotted source links with a separate external-link arrow */
