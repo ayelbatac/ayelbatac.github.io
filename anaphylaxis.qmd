@@ -80,7 +80,7 @@ Improving anaphylaxis outcomes depends in part on whether people can receive app
     </h3>
 
     <p>
-      Published in <i>Clinical &amp; Experimental Allergy</i>, this protocol outlines an international scoping review examining variation in emergency anaphylaxis treatment. The review investigates adrenaline use and alignment with clinical guidelines, with the aim of identifying priorities for future research.
+      Published in <a class="blog-source-link" href="https://onlinelibrary.wiley.com/journal/13652222" target="_blank" rel="noopener noreferrer"><span class="blog-link-text">Clinical &amp; Experimental Allergy</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, this protocol outlines an international scoping review examining variation in emergency anaphylaxis treatment. The review investigates adrenaline use and alignment with clinical guidelines, with the aim of identifying priorities for future research.
     </p>
 
     <a class="explore-button ana-publication-button" href="https://doi.org/10.1111/cea.70273"
@@ -108,7 +108,7 @@ Improving anaphylaxis outcomes depends in part on whether people can receive app
     </h3>
 
     <p>
-      This invited editorial in the <i>Clinical &amp; Experimental Allergy</i> special issue on <i>Allergy in China</i> examines the introduction of adrenaline auto-injectors in mainland China. It explores the challenges of expanding their availability and considers how regulatory developments and affordability influence access to emergency treatment.
+      This invited editorial in the <a class="blog-source-link" href="https://onlinelibrary.wiley.com/journal/13652222" target="_blank" rel="noopener noreferrer"><span class="blog-link-text">Clinical &amp; Experimental Allergy</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a> special issue on <a class="blog-source-link" href="https://onlinelibrary.wiley.com/doi/toc/10.1111/(ISSN)1365-2222.allergy-in-china" target="_blank" rel="noopener noreferrer"><span class="blog-link-text">Allergy in China</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a> examines the introduction of adrenaline auto-injectors in mainland China. It explores the challenges of expanding their availability and considers how regulatory developments and affordability influence access to emergency treatment.
     </p>
 
     <a class="explore-button ana-publication-button" href="https://doi.org/10.1111/cea.70028"
@@ -211,7 +211,7 @@ This research is conducted in my capacity as a researcher at the <a class="blog-
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 8px;
+    border-radius: 0;
     transition: transform 0.3s ease;
   }
 
@@ -243,6 +243,12 @@ This research is conducted in my capacity as a researcher at the <a class="blog-
     font-weight: 600;
   }
 
+  @media (max-width: 768px) {
+    .ana-publication-citation {
+      font-size: 0.8rem;
+    }
+  }
+
   a.ana-publication-link,
   a.ana-publication-link:visited {
     color: #1B153E;
@@ -264,7 +270,7 @@ This research is conducted in my capacity as a researcher at the <a class="blog-
     max-width: 100%;
     box-sizing: border-box;
     padding: 0.4rem 1rem;
-    border-radius: 8px;
+    border-radius: 0;
     background: #1B153E;
     color: #ffffff;
     font-size: 0.9rem;
