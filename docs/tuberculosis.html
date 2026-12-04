@@ -259,12 +259,12 @@ window.Quarto = {
   <!-- Publication Image -->
   <div style="flex: 0 0 400px; max-width: 100%;">
     <a href="https://doi.org/10.1080/22423982.2026.2700154" target="_blank" rel="noopener noreferrer">
-      <img src="tb_cws.png" alt="Planning and implementation of a community-wide tuberculosis screening intervention study" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+      <img src="tb_cws.png" alt="Planning and implementation of a community-wide tuberculosis screening intervention study" class="tb-publication-image">
     </a>
   </div>
 
   <!-- Publication Description -->
-  <div style="flex: 1; min-width: 250px;">
+  <div class="tb-publication-details">
 
     <!-- Title -->
     <h3 style="font-weight: 600; color: #1B153E; margin: 0 0 1rem 0; font-size: 1.05rem;" class="anchored">
@@ -275,12 +275,13 @@ window.Quarto = {
 
     <!-- Description -->
     <p>
-      This study, published in the <i>International Journal of Circumpolar Health</i>, examines the planning and delivery of a community-wide TB screening clinic during an outbreak in Naujaat, Nunavut. The clinic reached 89.2% of its original screening target and identified individuals requiring treatment for TB infection or disease. Drawing on findings from an internal After Action Review, the article explores how community engagement and operational experience can inform future screening responses in remote northern settings.
+      This study, published in the <a class="blog-source-link" href="https://www.tandfonline.com/journals/zich20" target="_blank" rel="noopener noreferrer"><span class="blog-link-text">International Journal of Circumpolar Health</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, examines the planning and delivery of a community-wide TB screening clinic during an outbreak in Naujaat, Nunavut. The clinic reached 89.2% of its original screening target and identified individuals requiring treatment for TB infection or disease. Drawing on findings from an internal After Action Review, the article explores how community engagement and operational experience can inform future screening responses in remote northern settings.
     </p>
 
     <div style="margin-top: 1rem; margin-bottom: 1rem;">
       <a href="https://doi.org/10.1080/22423982.2026.2700154" target="_blank" rel="noopener noreferrer" class="explore-button" style="
            flex: 0 0 auto;
+           border-radius: 0;
            padding: 0.4rem 1rem !important;
            font-size: 0.9rem !important;
            width: auto !important;
@@ -294,7 +295,7 @@ window.Quarto = {
     </div>
 
     <!-- Citation -->
-    <p style="font-size: 0.70rem;">
+    <p class="tb-publication-citation">
       <a href="https://doi.org/10.1080/22423982.2026.2700154" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1B153E;" onmouseover="this.style.color='#DE2221'" onmouseout="this.style.color='#1B153E'">
         Xie XT, <strong>Batac ALR</strong>, et al. Planning and implementation of a community-wide tuberculosis screening intervention: a case study from Naujaat, Nunavut, Canada. Int J Circumpolar Health. 2026 Dec;85(1):2700154. doi: 10.1080/22423982.2026.2700154.
       </a>
@@ -307,6 +308,51 @@ window.Quarto = {
 <style>
   h1, h2, h3, p {
     color: #1B153E;
+  }
+
+  .tb-publication-image {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .tb-publication-image:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  .tb-publication-details {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  .tb-publication-citation {
+    font-size: 0.70rem;
+  }
+
+  @media (max-width: 768px) {
+    .tb-publication-details {
+      flex: 1 1 250px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .tb-publication-citation {
+      font-size: 0.8rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tb-publication-image {
+      transition: none;
+    }
+
+    .tb-publication-image:hover {
+      transform: none;
+    }
   }
 
   /* Dotted source links with a separate external-link arrow */
