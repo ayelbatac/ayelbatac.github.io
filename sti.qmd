@@ -170,7 +170,7 @@ $~$
     padding: 1.25rem;
     background-color: #F8F8FA;
     border: 1px solid #DEDEE5;
-    border-radius: 8px;
+    border-radius: 0;
     color: #1B153E;
     text-decoration: none;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -250,6 +250,15 @@ $~$
   @media (max-width: 640px) {
     .sti-focus-grid {
       grid-template-columns: minmax(0, 1fr);
+    }
+
+    .sti-back-link {
+      display: inline-flex;
+      align-items: center;
+      box-sizing: border-box;
+      min-height: 44px;
+      max-width: 100%;
+      padding: 0.5rem 0;
     }
 
     #research-foci,
