@@ -245,12 +245,12 @@ Through my work at <a class="blog-source-link" href="https://nccid.ca" style="fo
   <!-- Resource Image -->
   <div style="flex: 0 1 400px; max-width: 100%;">
     <a href="https://nccid.ca/debrief/mpox/" target="_blank" rel="noopener noreferrer">
-      <img src="mpox_idx.png" alt="Mpox Disease Debrief" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+      <img src="mpox_idx.png" alt="Mpox Disease Debrief" class="mpox-resource-image">
     </a>
   </div>
 
   <!-- Resource Description -->
-  <div style="flex: 1; min-width: 250px;">
+  <div class="mpox-resource-details">
 
     <!-- Title -->
     <h3 style="font-weight: 600; color: #1B153E; margin: 0 0 1rem 0; font-size: 1.05rem;" class="anchored">
@@ -264,22 +264,24 @@ Through my work at <a class="blog-source-link" href="https://nccid.ca" style="fo
 
     <!-- Resource Button -->
     <div style="margin-top: 1rem; margin-bottom: 1rem;">
-      <a href="https://nccid.ca/debrief/mpox/" target="_blank" rel="noopener noreferrer" class="explore-button" style="
+      <a href="https://nccid.ca/debrief/mpox/" target="_blank" rel="noopener noreferrer" class="explore-button mpox-resource-button" style="
            flex: 0 0 auto;
+           border-radius: 0;
            padding: 0.4rem 1rem !important;
            font-size: 0.9rem !important;
            width: auto !important;
            min-width: unset !important;
-           white-space: nowrap !important;
            text-align: center;
-           display: inline-block !important;
+           display: inline-flex !important;
+           align-items: center;
+           justify-content: center;
          ">
         View the Mpox Disease Debrief
       </a>
     </div>
 
     <!-- Citation -->
-    <p style="font-size: 0.70rem;">
+    <p class="mpox-resource-citation">
       <a class="mpox-resource-link" href="https://nccid.ca/debrief/mpox/" target="_blank" rel="noopener noreferrer"><span style="font-weight: 600;">Batac A.</span> Mpox [Internet]. Winnipeg (MB): National Collaborating Centre for Infectious Diseases; 2025 Feb. Available from: https://nccid.ca/debrief/mpox/</a>
     </p>
 
@@ -302,6 +304,63 @@ Through my work at <a class="blog-source-link" href="https://nccid.ca" style="fo
 <style>
   h1, h2, h3, p {
     color: #1B153E;
+  }
+
+  .mpox-resource-image {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .mpox-resource-image:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  .mpox-resource-details {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  a.explore-button.mpox-resource-button {
+    white-space: nowrap;
+  }
+
+  .mpox-resource-citation {
+    font-size: 0.70rem;
+  }
+
+  @media (max-width: 768px) {
+    .mpox-resource-details {
+      flex: 1 1 250px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    a.explore-button.mpox-resource-button {
+      box-sizing: border-box;
+      max-width: 100%;
+      min-height: 44px;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .mpox-resource-citation {
+      font-size: 0.8rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mpox-resource-image {
+      transition: none;
+    }
+
+    .mpox-resource-image:hover {
+      transform: none;
+    }
   }
 
   /* Resource title and citation: underline on hover, without arrows. */

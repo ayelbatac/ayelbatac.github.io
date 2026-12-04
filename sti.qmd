@@ -255,6 +255,8 @@ $~$
     .sti-back-link {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
+      text-align: center;
       box-sizing: border-box;
       min-height: 44px;
       max-width: 100%;
