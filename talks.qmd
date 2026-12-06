@@ -10,50 +10,593 @@ format:
     anchor-links: false
 ---
 
-# TALKS AND PRESENTATIONS
+```{=html}
+<section id="talks" class="level1 talks-page">
+<h1 class="talks-page-title">TALKS AND PRESENTATIONS</h1>
 
-## Oral Presentations at Conferences
+<details class="talks-jump" id="talks-jump">
+  <summary>
+    <svg class="talks-jump-icon" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.4"
+         aria-hidden="true" focusable="false">
+      <circle cx="12" cy="12" r="10"/>
+      <path d="M7 12h10M12 7v10"/>
+    </svg>
+    <span>Jump to Section</span>
+  </summary>
+  <nav class="talks-jump-panel" aria-label="Talks and presentation sections">
+    <ul>
+      <li><a href="#oral-presentations">Oral Presentations</a></li>
+      <li><a href="#poster-presentations">Poster Presentations</a></li>
+      <li><a href="#invited-talks">Invited Talks</a></li>
+      <li><a href="#invited-workshops">Invited Workshops</a></li>
+    </ul>
+  </nav>
+</details>
 
-**Batac ALR\***, Merrill KA, Golding MA, Bhamra M, Harbottle Z, Kopsch I, Wilking E, Jonsson M, Ekström S, Abrams EM, Halbrich MA, Simons E, Roos LE, Keddy-Grant JA, Gerstner TV, St-Vincent J, Protudjer JLP. Infantile atopic dermatitis and maternal-infant bonding: a mixed methods study. Oral session presented at: European Academy of Allergy and Clinical Immunology Hybrid Congress 2023; 2023 Jun 9–11; Hamburg, Germany.
+<section class="talks-category" aria-labelledby="oral-presentations">
+<h2 class="talks-section-title" id="oral-presentations">Oral Presentations</h2>
+<div class="talk-list">
 
-**Batac ALR\***, Merrill KA, Golding MA, Askin N, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. Anaphylaxis and COVID-19 vaccine hesitancy: update on COVID-19 vaccine confidence amongst those living with allergy. Oral session presented at: European Academy of Allergy and Clinical Immunology Hybrid Congress 2023; 2023 Jun 9–11; Hamburg, Germany.
+  <article class="talk-item" aria-labelledby="oral-presentations-1">
+    <h3 class="talk-heading" id="oral-presentations-1">Infantile atopic dermatitis and maternal-infant bonding: a mixed methods study</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Merrill KA, Golding MA, Bhamra M, Harbottle Z, Kopsch I, Wilking E, Jonsson M, Ekström S, Abrams EM, Halbrich MA, Simons E, Roos LE, Keddy-Grant JA, Gerstner TV, St-Vincent J, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">European Academy of Allergy and Clinical Immunology Hybrid Congress 2023</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2023-06-09">2023 Jun 9</time>–<time datetime="2023-06-11">11</time></span>
+    </p>
+    <p class="talk-location">Hamburg, Germany</p>
+  </article>
 
-Merrill KA, **Batac ALR**, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP\*. Access to allergist knowledge important in improving COVID-19 vaccine hesitancy and confidence amongst people managing allergy. Oral session presented at: European Academy of Allergy and Clinical Immunology Hybrid Congress 2023; 2023 Jun 9–11; Hamburg, Germany.
+  <article class="talk-item" aria-labelledby="oral-presentations-2">
+    <h3 class="talk-heading" id="oral-presentations-2">Anaphylaxis and COVID-19 vaccine hesitancy: update on COVID-19 vaccine confidence amongst those living with allergy</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Merrill KA, Golding MA, Askin N, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">European Academy of Allergy and Clinical Immunology Hybrid Congress 2023</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2023-06-09">2023 Jun 9</time>–<time datetime="2023-06-11">11</time></span>
+    </p>
+    <p class="talk-location">Hamburg, Germany</p>
+  </article>
 
-**Batac ALR**, Merrill KA\*, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. A qualitative investigation into vaccine hesitancy and confidence amongst people managing allergy. Oral session presented at: Healthy Mind, Healthy Future. 18th Annual Child Health Research Days; 2022 Oct 26–27; Winnipeg, MB.
+  <article class="talk-item" aria-labelledby="oral-presentations-3">
+    <h3 class="talk-heading" id="oral-presentations-3">Access to allergist knowledge important in improving COVID-19 vaccine hesitancy and confidence amongst people managing allergy</h3>
+    <p class="talk-authors">Merrill KA, <span class="talk-author-highlight">Batac ALR</span>, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP*.</p>
+    <p class="talk-details">
+      <span class="talk-event">European Academy of Allergy and Clinical Immunology Hybrid Congress 2023</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2023-06-09">2023 Jun 9</time>–<time datetime="2023-06-11">11</time></span>
+    </p>
+    <p class="talk-location">Hamburg, Germany</p>
+  </article>
 
-**Batac ALR\***, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review. Oral session presented at: Healthy Mind, Healthy Future. 18th Annual Child Health Research Days; 2022 Oct 26–27; Winnipeg, MB.
+  <article class="talk-item" aria-labelledby="oral-presentations-4">
+    <h3 class="talk-heading" id="oral-presentations-4">A qualitative investigation into vaccine hesitancy and confidence amongst people managing allergy</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>, Merrill KA*, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">18th Annual Child Health Research Days</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2022-10-26">2022 Oct 26</time>–<time datetime="2022-10-27">27</time></span>
+    </p>
+    <p class="talk-location">Winnipeg, Canada</p>
+  </article>
 
-**Batac ALR\***, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review. Oral session presented at: Canadian Society of Allergy and Clinical Immunology Annual Scientific Meeting 2022. 77th Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting; 2022 Sep 23–25; Quebec City, QC.
+  <article class="talk-item" aria-labelledby="oral-presentations-5">
+    <h3 class="talk-heading" id="oral-presentations-5">vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">18th Annual Child Health Research Days</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2022-10-26">2022 Oct 26</time>–<time datetime="2022-10-27">27</time></span>
+    </p>
+    <p class="talk-location">Winnipeg, Canada</p>
+  </article>
 
-## Poster Presentations at Conferences
+  <article class="talk-item" aria-labelledby="oral-presentations-6">
+    <h3 class="talk-heading" id="oral-presentations-6">vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">77th Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2022-09-23">2022 Sep 23</time>–<time datetime="2022-09-25">25</time></span>
+    </p>
+    <p class="talk-location">Quebec City, Canada</p>
+  </article>
 
-**Batac ALR\***, Wong-Pack A, Lê ML, Reyes JCR, Bhamra MK, Hong B, Feldman LY, Fong AT, Bégin P. Beyond epinephrine underuse: a scoping review of global variation in anaphylaxis treatment and guideline-concordant care. Poster session presented at: Canadian Society of Allergy and Clinical Immunology Annual Scientific Meeting 2026. 81st Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting; 2026 Oct 15–18; Toronto, ON.
+</div>
+</section>
 
-**Batac A\***, Li L, Zhou K, Fitzpatrick T, Marley G, Zhao Y, Tan R, Day S, Tang W, Tucker J. “I Donate to Fight Stigma”: A Mixed Methods Study of Participation in Pay-it-Forward Strategies in a STI Testing Programme for Men Who Have Sex with Men in China. Poster session presented at: Asia-Pacific AIDS & Co-Infections Conference 2026; 2026 Jun 18–20; Tokyo, Japan.
+<section class="talks-category" aria-labelledby="poster-presentations">
+<h2 class="talks-section-title" id="poster-presentations">Poster Presentations</h2>
+<div class="talk-list">
 
-**Batac ALR\***, Merrill KA, Golding MA, Askin N, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. Anaphylaxis and COVID-19 vaccine hesitancy: update on COVID-19 vaccine confidence amongst those living with allergy. Poster session presented at: European Academy of Allergy and Clinical Immunology Hybrid Congress 2023; 2023 Jun 9–11; Hamburg, Germany.
+  <article class="talk-item" aria-labelledby="poster-presentations-1">
+    <h3 class="talk-heading" id="poster-presentations-1">Beyond epinephrine underuse: a scoping review of global variation in anaphylaxis treatment and guideline-concordant care</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Wong-Pack A, Lê ML, Reyes JCR, Bhamra MK, Hong B, Feldman LY, Fong AT, Bégin P.</p>
+    <p class="talk-details">
+      <span class="talk-event">81st Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2026-10-15">2026 Oct 15</time>–<time datetime="2026-10-18">18</time></span>
+    </p>
+    <p class="talk-location">Toronto, Canada</p>
+  </article>
 
-Merrill KA, **Batac ALR**, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP\*. Access to allergist knowledge important in improving COVID-19 vaccine hesitancy and confidence amongst people managing allergy. Poster session presented at: European Academy of Allergy and Clinical Immunology Hybrid Congress 2023; 2023 Jun 9–11; Hamburg, Germany.
+  <article class="talk-item" aria-labelledby="poster-presentations-2">
+    <h3 class="talk-heading" id="poster-presentations-2">“I Donate to Fight Stigma”: A Mixed Methods Study of Participation in Pay-it-Forward Strategies in a STI Testing Programme for Men Who Have Sex with Men in China</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac A</span>*, Li L, Zhou K, Fitzpatrick T, Marley G, Zhao Y, Tan R, Day S, Tang W, Tucker J.</p>
+    <p class="talk-details">
+      <span class="talk-event">Asia-Pacific AIDS &amp; Co-Infections Conference 2026</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2026-06-18">2026 Jun 18</time>–<time datetime="2026-06-20">20</time></span>
+    </p>
+    <p class="talk-location">Tokyo, Japan</p>
+  </article>
 
-**Batac ALR\***, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review. Poster session presented at: University of Manitoba 2023 Undergraduate Research Poster Competition; 2023 Mar 16; Winnipeg, MB.
+  <article class="talk-item" aria-labelledby="poster-presentations-3">
+    <h3 class="talk-heading" id="poster-presentations-3">Anaphylaxis and COVID-19 vaccine hesitancy: update on COVID-19 vaccine confidence amongst those living with allergy</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Merrill KA, Golding MA, Askin N, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">European Academy of Allergy and Clinical Immunology Hybrid Congress 2023</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2023-06-09">2023 Jun 9</time>–<time datetime="2023-06-11">11</time></span>
+    </p>
+    <p class="talk-location">Hamburg, Germany</p>
+  </article>
 
-Merrill KA\*, **Batac ALR**, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. A qualitative investigation into vaccine hesitancy and confidence amongst people managing allergy. Poster session presented at: Canadian Society of Allergy and Clinical Immunology Annual Scientific Meeting 2022. 77th Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting; 2022 Sep 23–25; Quebec City, QC.
+  <article class="talk-item" aria-labelledby="poster-presentations-4">
+    <h3 class="talk-heading" id="poster-presentations-4">Access to allergist knowledge important in improving COVID-19 vaccine hesitancy and confidence amongst people managing allergy</h3>
+    <p class="talk-authors">Merrill KA, <span class="talk-author-highlight">Batac ALR</span>, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP*.</p>
+    <p class="talk-details">
+      <span class="talk-event">European Academy of Allergy and Clinical Immunology Hybrid Congress 2023</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2023-06-09">2023 Jun 9</time>–<time datetime="2023-06-11">11</time></span>
+    </p>
+    <p class="talk-location">Hamburg, Germany</p>
+  </article>
 
-**Batac ALR\***, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP. vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review. Poster session presented at: Canadian Society of Allergy and Clinical Immunology Annual Scientific Meeting 2022. 77th Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting; 2022 Sep 23–25; Quebec City, QC.
+  <article class="talk-item" aria-labelledby="poster-presentations-5">
+    <h3 class="talk-heading" id="poster-presentations-5">vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">University of Manitoba 2023 Undergraduate Research Poster Competition</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2023-03-16">2023 Mar 16</time></span>
+    </p>
+    <p class="talk-location">Winnipeg, Canada</p>
+  </article>
 
-## Invited Talks
+  <article class="talk-item" aria-labelledby="poster-presentations-6">
+    <h3 class="talk-heading" id="poster-presentations-6">A qualitative investigation into vaccine hesitancy and confidence amongst people managing allergy</h3>
+    <p class="talk-authors">Merrill KA*, <span class="talk-author-highlight">Batac ALR</span>, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">77th Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2022-09-23">2022 Sep 23</time>–<time datetime="2022-09-25">25</time></span>
+    </p>
+    <p class="talk-location">Quebec City, Canada</p>
+  </article>
 
-**Batac ALR\***. A Career in Epidemiology and Biostatistics. In: Medical Careers Exploration Program, Pan Am Clinic; 2025 Mar 11; Winnipeg, MB.
+  <article class="talk-item" aria-labelledby="poster-presentations-7">
+    <h3 class="talk-heading" id="poster-presentations-7">vACcine COnfidence amongst those living with alleRgy during the coviD pandemic (ACCORD): a scoping review</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*, Merrill KA, Askin N, Golding MA, Abrams EM, Bégin P, Ben-Shoshan M, Ladouceur E, Roos LE, Protudjer V, Protudjer JLP.</p>
+    <p class="talk-details">
+      <span class="talk-event">77th Annual Canadian Society of Allergy and Clinical Immunology Scientific Meeting</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2022-09-23">2022 Sep 23</time>–<time datetime="2022-09-25">25</time></span>
+    </p>
+    <p class="talk-location">Quebec City, Canada</p>
+  </article>
 
-## Invited Workshops
+</div>
+</section>
 
-**Batac ALR**. Facilitator. Ask the Crowd: Practical Crowdsourcing Methods for HIV Implementation Science. Invited workshop conducted at: Asia-Pacific AIDS & Co-Infections Conference 2026; 2026 Jun 19; Tokyo, Japan.
+<section class="talks-category" aria-labelledby="invited-talks">
+<h2 class="talks-section-title" id="invited-talks">Invited Talks</h2>
+<div class="talk-list">
+
+  <article class="talk-item" aria-labelledby="invited-talks-1">
+    <h3 class="talk-heading" id="invited-talks-1">A Career in Epidemiology and Biostatistics</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>*.</p>
+    <p class="talk-details">
+      <span class="talk-event">Medical Careers Exploration Program, Pan Am Clinic</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2025-03-11">2025 Mar 11</time></span>
+    </p>
+    <p class="talk-location">Winnipeg, Canada</p>
+  </article>
+
+</div>
+</section>
+
+<section class="talks-category" aria-labelledby="invited-workshops">
+<h2 class="talks-section-title" id="invited-workshops">Invited Workshops</h2>
+<div class="talk-list">
+
+  <article class="talk-item" aria-labelledby="invited-workshops-1">
+    <h3 class="talk-heading" id="invited-workshops-1">Ask the Crowd: Practical Crowdsourcing Methods for HIV Implementation Science</h3>
+    <p class="talk-authors"><span class="talk-author-highlight">Batac ALR</span>.</p>
+    <p class="talk-details">
+      <span class="talk-event">Asia-Pacific AIDS &amp; Co-Infections Conference 2026</span>
+      <span class="talk-separator" aria-hidden="true">·</span>
+      <span class="talk-date"><time datetime="2026-06-19">2026 Jun 19</time></span>
+    </p>
+    <p class="talk-location">Tokyo, Japan</p>
+    <p class="talk-note">Facilitator.</p>
+  </article>
+
+</div>
+</section>
+
+<p class="talks-presenter-note">* Denotes presenting author.</p>
+</section>
+```
 
 $~$
 
-*\* Denotes presenting author.*
-
 $~$
 
-$~$
+```{=html}
+<style>
+/* Match the publications page's spacing and typography. */
+.talks-page {
+  padding-top: 2rem;
+  color: #1B153E;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+h1.talks-page-title,
+h2.talks-section-title,
+h3.talk-heading {
+  border: none;
+  padding-bottom: 0;
+  color: #1B153E;
+}
+
+h1.talks-page-title {
+  margin: 0 0 2rem;
+}
+
+h2.talks-section-title {
+  margin: 3rem 0 1.25rem;
+}
+
+.talks-jump + .talks-category > .talks-section-title {
+  margin-top: 0;
+}
+
+/* Static presentation entries use the same faint red hover tint. */
+.talk-list .talk-item {
+  padding: 2rem 0;
+  border-top: 1px solid #DE2221;
+  border-radius: 0;
+  color: #1B153E;
+}
+
+.talk-list .talk-item:first-child {
+  border-top: 0;
+}
+
+.talk-list .talk-item:last-child {
+  border-bottom: 1px solid #DE2221;
+}
+
+.talk-list .talk-item:hover,
+.talk-list .talk-item:focus-within {
+  background-color: rgba(222, 34, 33, 0.02);
+}
+
+.talk-list .talk-heading {
+  margin: 0 0 0.75rem;
+  padding: 0;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.talk-list .talk-authors,
+.talk-list .talk-details,
+.talk-list .talk-location,
+.talk-list .talk-note,
+.talks-presenter-note {
+  color: #1B153E;
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.talk-list .talk-authors {
+  margin: 0 0 0.6rem;
+}
+
+.talk-list .talk-details,
+.talk-list .talk-location {
+  margin: 0;
+}
+
+.talk-list .talk-author-highlight,
+.talk-list .talk-event {
+  font-weight: 600;
+}
+
+.talk-list .talk-separator {
+  padding: 0 0.35rem;
+  color: #DE2221;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.talk-list .talk-note {
+  margin: 0.6rem 0 0;
+  font-style: italic;
+}
+
+.talks-presenter-note {
+  margin: 3rem 0 0;
+  font-style: italic;
+}
+
+@media (max-width: 640px) {
+  .talk-list .talk-item {
+    padding: 1.5rem 0;
+  }
+}
+
+/* Collapsible navigation that stays below the website header */
+:root {
+  --talks-header-offset: 80px;
+  --talks-jump-height: 2.6rem;
+  --talks-anchor-offset: calc(80px + 3.6rem);
+}
+
+/* Let ordinary section links jump immediately on this page. */
+html.talks-navigation-ready {
+  scroll-behavior: auto !important;
+}
+
+.talks-jump {
+  position: sticky;
+  top: var(--talks-header-offset);
+  z-index: 50;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  background: #ffffff;
+  color: #1B153E;
+  border: none;
+  box-shadow: none;
+}
+
+.talks-jump > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 2.6rem;
+  padding: 0.45rem 0;
+  margin: 0;
+  color: #1B153E;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+}
+
+.talks-jump > summary::-webkit-details-marker {
+  display: none;
+}
+
+.talks-jump > summary::marker {
+  content: "";
+}
+
+.talks-jump > summary:hover {
+  color: #DE2221;
+}
+
+.talks-jump > summary:focus-visible {
+  outline: 2px solid #DE2221;
+  outline-offset: 2px;
+}
+
+.talks-jump-icon {
+  flex: 0 0 1rem;
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.15s ease;
+}
+
+.talks-jump[open] .talks-jump-icon {
+  transform: rotate(45deg);
+}
+
+.talks-jump-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: min(24rem, 100%);
+  box-sizing: border-box;
+  max-height: calc(100vh - var(--talks-header-offset) - var(--talks-jump-height) - 1rem);
+  max-height: calc(100dvh - var(--talks-header-offset) - var(--talks-jump-height) - 1rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.5rem;
+  background: #ffffff;
+  border: 1px solid rgba(27, 21, 62, 0.14);
+  box-shadow: 0 3px 10px rgba(27, 21, 62, 0.08);
+}
+
+.talks-jump-panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.talks-jump-panel a {
+  display: block;
+  min-height: 2.6rem;
+  padding: 0.5rem 0.65rem;
+  border-left: 2px solid transparent;
+  color: #1B153E;
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.4;
+  text-decoration: none !important;
+}
+
+.talks-jump-panel a:hover,
+.talks-jump-panel a:focus-visible {
+  color: #DE2221;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.talks-jump-panel a:focus-visible {
+  outline: 2px solid #DE2221;
+  outline-offset: -2px;
+}
+
+.talks-jump-panel a[aria-current="location"] {
+  border-left-color: #DE2221;
+  font-weight: 600;
+}
+
+/* Leave room for both the site header and the sticky jump control */
+h2.talks-section-title {
+  scroll-margin-top: var(--talks-anchor-offset);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --talks-header-offset: 100px;
+    --talks-anchor-offset: calc(100px + 3.6rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .talks-jump-icon {
+    transition: none;
+  }
+}
+
+
+</style>
+
+<script>
+(() => {
+  function initTalkNavigation() {
+    const menu = document.getElementById('talks-jump');
+    if (!menu) return;
+
+    const summary = menu.querySelector('summary');
+    const root = document.documentElement;
+    root.classList.add('talks-navigation-ready');
+    const headers = [...document.querySelectorAll(
+      '#quarto-header, #quarto-header .navbar, body > header.navbar'
+    )];
+    const sections = [...menu.querySelectorAll('nav a[href^="#"]')]
+      .map(link => ({ link, target: document.getElementById(link.hash.slice(1)) }))
+      .filter(section => section.target);
+
+    sections.forEach(({ target }) => target.setAttribute('tabindex', '-1'));
+
+    let anchorOffset = 0;
+    let lastHeaderHeight = -1;
+    let lastMenuHeight = -1;
+    let pendingFrame = null;
+
+    function updateOffsets() {
+      const headerHeight = Math.ceil(Math.max(0, ...headers.map(header => {
+        const rect = header.getBoundingClientRect();
+        return rect.height > 0 ? rect.bottom : 0;
+      })));
+      const menuHeight = Math.ceil(menu.getBoundingClientRect().height);
+      anchorOffset = headerHeight + menuHeight + 16;
+
+      if (headerHeight !== lastHeaderHeight || menuHeight !== lastMenuHeight) {
+        root.style.setProperty('--talks-header-offset', `${headerHeight}px`);
+        root.style.setProperty('--talks-jump-height', `${menuHeight}px`);
+        root.style.setProperty('--talks-anchor-offset', `${anchorOffset}px`);
+        lastHeaderHeight = headerHeight;
+        lastMenuHeight = menuHeight;
+      }
+    }
+
+    function updateCurrentSection() {
+      let current = sections[0];
+      for (const section of sections) {
+        if (section.target.getBoundingClientRect().top <= anchorOffset + 24) {
+          current = section;
+        }
+      }
+      sections.forEach(section => {
+        if (section === current) {
+          section.link.setAttribute('aria-current', 'location');
+        } else {
+          section.link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    function queueUpdate() {
+      if (pendingFrame !== null) return;
+      pendingFrame = requestAnimationFrame(() => {
+        pendingFrame = null;
+        updateOffsets();
+        updateCurrentSection();
+      });
+    }
+
+    sections.forEach(({ link }) => {
+      link.addEventListener('click', event => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        updateOffsets();
+        // Keep the native href navigation. Close only after the click finishes.
+        requestAnimationFrame(() => {
+          menu.open = false;
+          queueUpdate();
+        });
+      });
+    });
+
+    document.addEventListener('click', event => {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) {
+        event.preventDefault();
+        menu.open = false;
+        summary.focus({ preventScroll: true });
+      }
+    });
+
+    window.addEventListener('scroll', queueUpdate, { passive: true });
+    window.addEventListener('resize', queueUpdate);
+    window.addEventListener('load', queueUpdate);
+    window.addEventListener('hashchange', queueUpdate);
+
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(queueUpdate);
+      headers.forEach(header => observer.observe(header));
+      observer.observe(summary);
+    }
+
+    updateOffsets();
+    updateCurrentSection();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initTalkNavigation, { once: true });
+  } else {
+    initTalkNavigation();
+  }
+})();
+</script>
+```
