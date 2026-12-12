@@ -145,7 +145,7 @@ $~$
 
 ### Ayel Luis R. Batac
 
-**Public Health Scientist**
+**Public Health Scientist and Health Systems Researcher**
 
 **Ayel holds the following positions:**
 
@@ -154,7 +154,7 @@ $~$
 - Member, Centre for Data and Statistical Science for Health, London School of Hygiene \& Tropical Medicine  
 - Member, Centre for Maternal, Adolescent, Reproductive, and Child Health, London School of Hygiene \& Tropical Medicine
 - Member, Centre for Evaluation, London School of Hygiene \& Tropical Medicine  
-- Researcher, Social Engagement to Spur Health (SESH Global), China hub of the Social Innovation in Health Initiative (SIHI)  
+- Researcher, Social Engagement to Spur Health (SESH Global), China hub of the Social Innovation in Health Initiative  
 - Researcher, Institute for Global Health and Infectious Diseases, School of Medicine, University of North Carolina at Chapel Hill  
 - Research Affiliate, Dermatology Hospital of Southern Medical University (南方医科大学皮肤病医院), Guangdong Provincial Dermatology Hospital (广东省皮肤病医院)   
 - Partner, National Collaborating Centre for Infectious Diseases, Rady Faculty of Health Sciences, University of Manitoba  
@@ -186,11 +186,11 @@ I value research conducted with, rather than simply about, the communities and p
 
 <div style="margin-top: 2rem;"></div>
 
-**Master of Science (MSc), Public Health**  
+**Master of Science (MSc), Public Health (Health Economics)**  
 [London School of Hygiene \& Tropical Medicine](https://www.lshtm.ac.uk/), London, United Kingdom  
 <div style="font-size: 0.9em; margin-top: 0.5rem;">
-Thesis: “A Mixed Methods Analysis of Pay-it-Forward Strategies in a Sexually Transmitted Infection Testing Programme for Men Who Have Sex with Men in China”  
-Supervision: [Joseph D\. Tucker, MD, AM, PhD](https://www.lshtm.ac.uk/aboutus/people/tucker.joe)
+Thesis: “A Mixed Methods Analysis of Pay-it-Forward Strategies in a Sexually Transmitted Infection Testing Programme for Men Who Have Sex with Men in China”
+<span style="display: block; padding-top: 0.4rem;">Supervision: [Joseph D\. Tucker, MD, AM, PhD](https://www.lshtm.ac.uk/aboutus/people/tucker.joe)</span>
 
 </div>
 
