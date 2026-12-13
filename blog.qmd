@@ -11,82 +11,148 @@ format:
 
 # BLOG
 
-<p style="color: #1B153E; font-size: 1.2rem; margin-top: 1.5rem;">Latest Posts</p>
-
-<ul style="list-style: none; padding: 0; margin-top: 1rem;">
-
-  <!-- Blog Post 7 (Most Recent) -->
-  <li style="margin-bottom: 1.5rem;">
-    <a href="nasal-epinephrine-canada.qmd" style="color: #1B153E; font-size: 1.1rem; font-weight: bold; text-decoration: none;" 
-       onmouseover="this.style.color='#DE2221'" 
-       onmouseout="this.style.color='#1B153E'">
-      Nasal Epinephrine in Canada: What We Know So Far
+<ul class="blog-post-list">
+  <!-- Blog Post 8 (Most Recent) -->
+  <li>
+    <a class="blog-post-entry" href="hiv-prevention-canada-funding-changes.qmd">
+      <span class="blog-post-title">HIV Prevention in Canada: Understanding the Funding Changes</span>
+      <span class="blog-post-date">Published: <time datetime="2026-12-12">December 12, 2026</time></span>
     </a>
-    <div style="font-size: 0.9rem; color: #555;">Published: May 15, 2026</div>
   </li>
-  
+  <!-- Blog Post 7 -->
+  <li>
+    <a class="blog-post-entry" href="nasal-epinephrine-canada.qmd">
+      <span class="blog-post-title">Nasal Epinephrine in Canada: What We Know So Far</span>
+      <span class="blog-post-date">Published: <time datetime="2026-05-15">May 15, 2026</time></span>
+    </a>
+  </li>
   <!-- Blog Post 6 -->
-  <li style="margin-bottom: 1.5rem;">
-    <a href="manitoba-hiv-emergency.qmd" style="color: #1B153E; font-size: 1.1rem; font-weight: bold; text-decoration: none;" 
-       onmouseover="this.style.color='#DE2221'" 
-       onmouseout="this.style.color='#1B153E'">
-      Understanding Manitoba's HIV Emergency
+  <li>
+    <a class="blog-post-entry" href="manitoba-hiv-emergency.qmd">
+      <span class="blog-post-title">Understanding Manitoba's HIV Emergency</span>
+      <span class="blog-post-date">Published: <time datetime="2026-05-09">May 9, 2026</time></span>
     </a>
-    <div style="font-size: 0.9rem; color: #555;">Published: May 9, 2026</div>
   </li>
-  
   <!-- Blog Post 5 -->
-  <li style="margin-bottom: 1.5rem;">
-    <a href="anaphylaxis-adrenaline-access.qmd" style="color: #1B153E; font-size: 1.1rem; font-weight: bold; text-decoration: none;" 
-       onmouseover="this.style.color='#DE2221'" 
-       onmouseout="this.style.color='#1B153E'">
-      Anaphylaxis: Why Access to Adrenaline Matters
+  <li>
+    <a class="blog-post-entry" href="anaphylaxis-adrenaline-access.qmd">
+      <span class="blog-post-title">Anaphylaxis: Why Access to Adrenaline Matters</span>
+      <span class="blog-post-date">Published: <time datetime="2026-03-10">March 10, 2026</time></span>
     </a>
-    <div style="font-size: 0.9rem; color: #555;">Published: Mar 10, 2026</div>
   </li>
-  
   <!-- Blog Post 4 -->
-  <li style="margin-bottom: 1.5rem;">
-    <a href="syphilis-self-testing.qmd" style="color: #1B153E; font-size: 1.1rem; font-weight: bold; text-decoration: none;" 
-       onmouseover="this.style.color='#DE2221'" 
-       onmouseout="this.style.color='#1B153E'">
-      Syphilis Self-Testing: Rethinking Access to Diagnosis
+  <li>
+    <a class="blog-post-entry" href="syphilis-self-testing.qmd">
+      <span class="blog-post-title">Syphilis Self-Testing: Rethinking Access to Diagnosis</span>
+      <span class="blog-post-date">Published: <time datetime="2026-01-02">January 2, 2026</time></span>
     </a>
-    <div style="font-size: 0.9rem; color: #555;">Published: Jan 2, 2026</div>
   </li>
-  
   <!-- Blog Post 3 -->
-  <li style="margin-bottom: 1.5rem;">
-    <a href="u-equals-u.qmd" style="color: #1B153E; font-size: 1.1rem; font-weight: bold; text-decoration: none;" 
-       onmouseover="this.style.color='#DE2221'" 
-       onmouseout="this.style.color='#1B153E'">
-      U=U: What It Means and Why It Matters
+  <li>
+    <a class="blog-post-entry" href="u-equals-u.qmd">
+      <span class="blog-post-title">U=U: What It Means and Why It Matters</span>
+      <span class="blog-post-date">Published: <time datetime="2025-05-23">May 23, 2025</time></span>
     </a>
-    <div style="font-size: 0.9rem; color: #555;">Published: May 23, 2025</div>
   </li>
-
   <!-- Blog Post 2 -->
-  <li style="margin-bottom: 1.5rem;">
-    <a href="sti-talk.qmd" style="color: #1B153E; font-size: 1.1rem; font-weight: bold; text-decoration: none;" 
-       onmouseover="this.style.color='#DE2221'" 
-       onmouseout="this.style.color='#1B153E'">
-      Let’s Talk About STIs
+  <li>
+    <a class="blog-post-entry" href="sti-talk.qmd">
+      <span class="blog-post-title">Let’s Talk About STIs</span>
+      <span class="blog-post-date">Published: <time datetime="2025-05-10">May 10, 2025</time></span>
     </a>
-    <div style="font-size: 0.9rem; color: #555;">Published: May 10, 2025</div>
   </li>
-
   <!-- Blog Post 1 -->
-  <li style="margin-bottom: 1.5rem;">
-    <a href="my-way-to-public-health.qmd" style="color: #1B153E; font-size: 1.1rem; font-weight: bold; text-decoration: none;" 
-       onmouseover="this.style.color='#DE2221'" 
-       onmouseout="this.style.color='#1B153E'">
-      How I Found My Way to Public Health
+  <li>
+    <a class="blog-post-entry" href="my-way-to-public-health.qmd">
+      <span class="blog-post-title">How I Found My Way to Public Health</span>
+      <span class="blog-post-date">Published: <time datetime="2025-05-07">May 7, 2025</time></span>
     </a>
-    <div style="font-size: 0.9rem; color: #555;">Published: May 7, 2025</div>
   </li>
-
 </ul>
 
 $~$
 
 $~$
+
+<style>
+  /* Blog list */
+  .blog-post-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 2rem;
+  }
+
+  /* Original spacing between entries */
+  .blog-post-list > li {
+    margin: 0 0 1.5rem;
+    padding: 0;
+    min-width: 0;
+  }
+
+  /* Entire entry clickable, without additional padding */
+  .blog-post-list a.blog-post-entry {
+    display: block;
+    box-sizing: border-box;
+    padding: 0;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  /* Prevent the link itself from underlining the date. */
+  .blog-post-list a.blog-post-entry,
+  .blog-post-list a.blog-post-entry:visited,
+  .blog-post-list a.blog-post-entry:hover,
+  .blog-post-list a.blog-post-entry:focus,
+  .blog-post-list a.blog-post-entry:active {
+    color: #1B153E;
+    text-decoration: none !important;
+  }
+
+  /* Titles */
+  .blog-post-list .blog-post-title {
+    display: block;
+    margin: 0;
+    color: #1B153E;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: inherit;
+    text-decoration: none;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  /* Dates with original spacing */
+  .blog-post-list .blog-post-date {
+    display: block;
+    margin: 0;
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: inherit;
+    text-decoration: none;
+  }
+
+  /* Hover anywhere on the entry to underline only its title. */
+  @media (hover: hover) {
+    .blog-post-list a.blog-post-entry:hover .blog-post-title {
+      color: #DE2221;
+      text-decoration-line: underline;
+    }
+  }
+
+  /* Keyboard navigation */
+  .blog-post-list a.blog-post-entry:focus-visible {
+    outline: 2px solid #DE2221;
+    outline-offset: 4px;
+  }
+
+  .blog-post-list a.blog-post-entry:focus-visible .blog-post-title {
+    color: #DE2221;
+    text-decoration-line: underline;
+  }
+
+  /* Feedback when pressing the entry */
+  .blog-post-list a.blog-post-entry:active .blog-post-title {
+    color: #DE2221;
+  }
+</style>

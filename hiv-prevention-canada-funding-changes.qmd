@@ -1,0 +1,382 @@
+---
+title: "HIV Prevention in Canada: Understanding the Funding Changes | Ayel L. R. Batac"
+title-block: false
+date: "2026-12-12"
+lang: en-CA
+canonical-url: https://ayelbatac.github.io/hiv-prevention-canada-funding-changes
+description: "An exploration of changes to HIV prevention funding in Canada, the role of community organizations, and how prevention programs are evaluated."
+format:
+  html:
+    toc: false
+    anchor-links: false
+---
+
+# HIV Prevention in Canada: Understanding the Funding Changes
+
+December 12, 2026
+
+$~$
+
+On December 2, 2026, five national HIV organizations <a class="blog-source-link" href="https://www.hivlegalnetwork.ca/site/public-health-agency-of-canada-defunds-seven-national-hiv-and-harm-reduction-projects-ahead-of-world-aids-day/?lang=en"><span class="blog-link-text">reported</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a> that the Public Health Agency of Canada (PHAC) would not extend funding for seven projects supporting Canada's response to HIV, hepatitis C, and other infections that can spread through sexual contact or exposure to infected blood.
+
+The five organizations are CAAN Communities, Alliances & Networks, the Canadian AIDS Society, the Canadian HIV/AIDS Black, African & Caribbean Network, the HIV Legal Network, and Realize.
+
+According to <a class="blog-source-link" href="https://www.cjme.com/2026/12/04/phac-pulls-funding-for-five-hiv-organizations-amidst-worrying-infection-rates/"><span class="blog-link-text">reporting by The Canadian Press on December 4</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, PHAC invests more than $26 million annually through its HIV and Hepatitis C Community Action Fund. It also provides $7 million annually for harm reduction programs, which help reduce health risks associated with drug use, for example by providing sterile injecting equipment. Individual projects can receive funding for up to five years.
+
+PHAC said it would continue funding most of the 149 projects it supports, with a focus on services delivered directly to people in areas with the highest HIV rates. The organizations are concerned about how the decision could affect local services.
+
+### HIV in Canada
+
+According to <a class="blog-source-link" href="https://health-infobase.canada.ca/hiv-treatment/"><span class="blog-link-text">PHAC&#x27;s latest estimates</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, approximately 70,900 people were living with HIV in Canada at the end of 2024. An estimated 2,517 people acquired HIV that year, an increase of nearly 23% compared with 2022.
+
+<a class="blog-source-link" href="https://www.canada.ca/en/public-health/services/diseases/hiv-aids/health-professionals/surveillance-highlights.html"><span class="blog-link-text">Preliminary figures released by PHAC on December 1, 2026</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, show that new HIV diagnoses declined nationally from 2,278 in 2024 to 1,921 in 2025. The 2025 figures may change as more information becomes available.
+
+Someone diagnosed with HIV in 2025 may have acquired the virus months or years earlier. Changes in diagnosis numbers can also reflect changes in testing and reporting. Fewer diagnoses don't necessarily mean fewer people are acquiring HIV.
+
+In 2025, <a class="blog-source-link" href="https://www.canada.ca/en/public-health/services/diseases/hiv-aids/health-professionals/surveillance-highlights.html"><span class="blog-link-text">Manitoba recorded 22.9 new diagnoses per 100,000 people</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, approximately five times the national rate of 4.6. <a class="blog-source-link" href="https://www.canada.ca/en/public-health/services/diseases/hiv-aids/health-professionals/surveillance-highlights.html"><span class="blog-link-text">Saskatchewan recorded 21.0</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, about four-and-a-half times the national rate.
+
+<a class="blog-source-link" href="https://news.gov.mb.ca/news/index.html?item=73717"><span class="blog-link-text">Manitoba declared an HIV public health emergency on May 7, 2026</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>. When I wrote about <a class="blog-source-link" href="https://ayelbatac.github.io/when-evidence-doesnt-reach-people.html"><span class="blog-link-text">the emergency</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a> later that month, the province had reported 328 new diagnoses for 2025. In its <a class="blog-source-link" href="https://news.gov.mb.ca/news/print%2Cindex.html?item=76261&amp;posted=2026-12-01"><span class="blog-link-text">December 1 update</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, Manitoba reported 345 diagnoses for that year, compared with 90 in 2019.
+
+### What role do community organizations play?
+
+Pre-exposure prophylaxis (PrEP) is medication that people without HIV can take before a possible exposure to the virus. It's highly effective at preventing HIV when taken as prescribed.
+
+Effective HIV treatment allows people living with HIV to live long and healthy lives. It also reduces the amount of virus in the blood, known as the viral load. People living with HIV who maintain a viral load below 200 copies per mL of blood through effective treatment cannot transmit HIV through sex. This is known as <a class="blog-source-link" href="https://www.canada.ca/en/services/health/campaigns/hiv-aids.html"><span class="blog-link-text">Undetectable = Untransmittable (U=U)</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, which I've discussed in an earlier blog on <a class="blog-source-link" href="https://ayelbatac.github.io/u-equals-u.html"><span class="blog-link-text">the science behind U=U</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>.
+
+Someone who could benefit from PrEP may not know where to get it. Others may hesitate to seek HIV testing because of previous experiences of discrimination in healthcare.
+
+Community organizations can help by providing information about HIV, connecting people with healthcare services, and supporting people living with HIV.
+
+National organizations also support local service providers. Speaking to The Canadian Press, CAAN's chief executive described how the organization develops resources and provides training for people working in communities affected by HIV. Smaller organizations may not have the resources to do this independently.
+
+The chief executive also said that approximately $750,000 in funding would end in March 2027, equivalent to about one-fifth of the organization's funding.
+
+Some national organizations also work on legal and human rights issues affecting people living with HIV, including discrimination and barriers to accessing healthcare.
+
+### Understanding the costs of HIV prevention and care
+
+A <a class="blog-source-link" href="https://ihe.ca/document/hiv-targets-in-canada/"><span class="blog-link-text">report from the Institute of Health Economics</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, released in January 2025, estimated the lifetime economic costs associated with HIV among people newly diagnosed in 2021.
+
+The researchers used existing data on healthcare costs, life expectancy, and employment to estimate the economic costs over a person's lifetime. They didn't follow individuals throughout their lives.
+
+They estimated an average lifetime economic cost of approximately $1.44 million per person.
+
+```{=html}
+<figure class="hiv-costs" aria-labelledby="hiv-costs-title">
+  <figcaption id="hiv-costs-title" class="hiv-costs-title">
+    Estimated lifetime economic cost associated with HIV
+  </figcaption>
+  <p class="hiv-costs-subtitle">Average per person newly diagnosed in Canada in 2021</p>
+  <p class="hiv-costs-total">$1.44 million</p>
+
+  <div class="hiv-costs-bar" aria-hidden="true">
+    <span class="hiv-costs-healthcare"></span>
+    <span class="hiv-costs-productivity"></span>
+    <span class="hiv-costs-quality"></span>
+  </div>
+
+  <ul class="hiv-costs-breakdown" role="list" aria-label="Components of the estimated lifetime economic cost">
+    <li class="hiv-costs-row">
+      <span class="hiv-costs-key hiv-costs-healthcare" aria-hidden="true"></span>
+      <div class="hiv-costs-detail">
+        <p class="hiv-costs-label">Healthcare costs</p>
+        <p class="hiv-costs-description">Including medication, laboratory tests, and medical care.</p>
+      </div>
+      <div class="hiv-costs-amount">
+        <p class="hiv-costs-value">$310,000</p>
+        <p class="hiv-costs-share">22%</p>
+      </div>
+    </li>
+    <li class="hiv-costs-row">
+      <span class="hiv-costs-key hiv-costs-productivity" aria-hidden="true"></span>
+      <div class="hiv-costs-detail">
+        <p class="hiv-costs-label">Productivity losses</p>
+        <p class="hiv-costs-description">Estimated losses in paid work, household work, and caregiving.</p>
+      </div>
+      <div class="hiv-costs-amount">
+        <p class="hiv-costs-value">$820,000</p>
+        <p class="hiv-costs-share">57%</p>
+      </div>
+    </li>
+    <li class="hiv-costs-row">
+      <span class="hiv-costs-key hiv-costs-quality" aria-hidden="true"></span>
+      <div class="hiv-costs-detail">
+        <p class="hiv-costs-label">Quality-of-life losses</p>
+        <p class="hiv-costs-description">An estimate that places a monetary value on years of life lost or lived in poorer health.</p>
+      </div>
+      <div class="hiv-costs-amount">
+        <p class="hiv-costs-value">$309,000</p>
+        <p class="hiv-costs-share">21%</p>
+      </div>
+    </li>
+  </ul>
+
+  <p class="hiv-costs-note">Figures are rounded and reported in 2024 Canadian dollars in Table 4. Source: <a class="blog-source-link" href="https://ihe.ca/files/hiv_targets_in_canada.pdf#page=17"><span class="blog-link-text">Institute of Health Economics</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a>, Table 4, p. 9. The report received industry funding.</p>
+</figure>
+```
+
+Healthcare costs account for about 22% of the estimate. The remainder represents wider economic losses rather than direct healthcare spending.
+
+These estimates depend on assumptions about health, employment, and healthcare costs that may change over time. They won't reflect everyone's individual circumstances. Nor are they a measure of a person's worth.
+
+These figures also don't tell us how much Canada would save by funding a particular prevention program. That would depend on the program's costs, how effectively it prevents infections, and how long those benefits last.
+
+In Canada, the federal government funds national HIV prevention initiatives, while provinces and territories are primarily responsible for delivering healthcare.
+
+If changes to federal prevention funding lead to more HIV infections, provincial and territorial health systems may face additional costs for testing, treatment, and care.
+
+### How do we know whether prevention programs work?
+
+For HIV prevention, we might examine how many people get tested, how many start PrEP, or whether people living with HIV remain on treatment. These outcomes can be measured, although it isn't always easy to determine how much of that change is due to the program itself.
+
+Evaluating national organizations can be more complicated because some of their work involves supporting other organizations rather than providing care directly.
+
+For example, a training program might improve a healthcare provider's understanding of HIV prevention. Whether that training eventually leads to more people accessing PrEP or fewer people acquiring HIV is a different question, and one that may take longer to answer.
+
+PHAC's <a class="blog-source-link" href="https://www.canada.ca/en/health-canada/corporate/transparency/corporate-management-reporting/evaluation/sexually-transmitted-blood-borne-infections-activities-2018-2019-to-2022-2023.html"><span class="blog-link-text">evaluation published in 2024</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a> examined its activities between 2018–19 and 2022–23. Organizations receiving funding generally reported that their projects had achieved what they set out to do, although the evaluation relied partly on information reported by the organizations themselves.
+
+In one education project, 77% of participating young people from the ethnic and cultural communities the project served reported that they were more likely to get tested for HIV or other sexually transmitted infections. Knowing that someone intends to get tested is useful, but it doesn't necessarily tell us whether they've done so.
+
+The evaluation recommended improving how funded organizations measure their results and sharing the findings more promptly. Recording how many tests were completed, for example, would provide information that a survey about intentions alone couldn't capture.
+
+That doesn't tell us how effective the seven projects affected by the recent funding decision were. The evaluation covered an earlier funding period, and we would need to examine the evidence for those projects individually.
+
+The Canadian Press also reported that PHAC had cited limited reported impact and a lack of evidence of wider changes when explaining its decision not to extend funding to the HIV Legal Network. The organization disputed that assessment. It isn't clear whether the same reasoning applied to the other projects.
+
+### What happens next?
+
+Canada's <a class="blog-source-link" href="https://www.canada.ca/en/public-health/services/publications/diseases-conditions/sexually-transmitted-blood-borne-infections-action-plan-2024-2030.html"><span class="blog-link-text">Sexually Transmitted and Blood-Borne Infections Action Plan 2024–2030</span><span class="blog-link-arrow" aria-hidden="true">&nbsp;↗</span></a> includes commitments to supporting community-led responses, improving access to services, and monitoring progress.
+
+It's too early to know whether these funding decisions will affect HIV transmission or healthcare spending. Much will depend on which activities continue and whether local organizations can still access the support they need.
+
+The public reports I've read so far don't explain how each of the seven projects was assessed or how the effects of ending their funding will be measured.
+
+–Ayel
+
+$~$
+
+<div class="blog-disclaimer">
+  <p><small><strong>Disclaimer:</strong> This blog is for informational and educational purposes only and is not a substitute for professional medical advice.</small></p>
+</div>
+
+$~$
+
+<style>
+  h1, h2, h3, p {
+    color: #1B153E;
+  }
+
+  /* Dotted source links with a separate external-link arrow */
+  a.blog-source-link,
+  a.blog-source-link:visited {
+    color: #1B153E;
+  }
+
+  a.blog-source-link,
+  a.blog-source-link:hover,
+  a.blog-source-link:focus,
+  a.blog-source-link:focus-visible {
+    text-decoration: none !important;
+  }
+
+  a.blog-source-link .blog-link-text {
+    text-decoration: underline dotted;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  a.blog-source-link .blog-link-arrow {
+    font-size: 0.8em;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  a.blog-source-link:hover,
+  a.blog-source-link:focus-visible {
+    color: #DE2221;
+  }
+
+  a.blog-source-link:focus-visible {
+    outline: 2px solid #DE2221;
+    outline-offset: 3px;
+  }
+
+  /* Match bold article text to the semibold source links. */
+  #quarto-document-content strong,
+  #quarto-document-content b,
+  a.blog-source-link .blog-link-text strong {
+    font-weight: 600;
+  }
+
+  .blog-disclaimer {
+    margin-top: 2rem;
+    overflow-wrap: break-word;
+  }
+
+  .blog-disclaimer small {
+    font-size: 0.85em;
+  }
+
+  .blog-disclaimer strong {
+    font-weight: 600;
+  }
+
+  /* Lifetime economic cost: the three rounded shares sum to 100%. */
+  .hiv-costs {
+    --hiv-costs-navy: #1B153E;
+    --hiv-costs-red: #DE2221;
+    --hiv-costs-tint: #8D8A9F;
+    width: 100%;
+    margin: 2.5rem 0;
+    padding: 1.5rem;
+    border: 1px solid rgba(27, 21, 62, 0.15);
+    border-radius: 1rem;
+    background: #fff;
+    color: var(--hiv-costs-navy);
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .hiv-costs,
+  .hiv-costs * {
+    box-sizing: border-box;
+  }
+
+  .hiv-costs .hiv-costs-title {
+    margin: 0 0 0.75rem;
+    padding: 0;
+    color: var(--hiv-costs-navy);
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .hiv-costs .hiv-costs-subtitle {
+    margin: 0;
+    color: var(--hiv-costs-navy);
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .hiv-costs .hiv-costs-total {
+    margin: 1.1rem 0 1.25rem;
+    color: var(--hiv-costs-red);
+    font-size: 2.6rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hiv-costs-bar {
+    display: grid;
+    grid-template-columns: 22fr 57fr 21fr;
+    width: 100%;
+    height: 1.75rem;
+    margin-bottom: 1.25rem;
+    overflow: hidden;
+    border-radius: 0.45rem;
+  }
+
+  .hiv-costs-healthcare {
+    background-color: var(--hiv-costs-navy);
+  }
+
+  .hiv-costs-productivity {
+    background-color: var(--hiv-costs-red);
+  }
+
+  .hiv-costs-quality {
+    background-color: var(--hiv-costs-tint);
+  }
+
+  .hiv-costs-breakdown {
+    display: grid;
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hiv-costs-row {
+    display: grid;
+    grid-template-columns: 0.8rem minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 0.3rem 0.65rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  .hiv-costs-key {
+    display: block;
+    width: 0.8rem;
+    height: 0.8rem;
+    margin-top: 0.35rem;
+    border-radius: 0.2rem;
+  }
+
+  .hiv-costs .hiv-costs-label,
+  .hiv-costs .hiv-costs-value {
+    margin: 0;
+    color: var(--hiv-costs-navy);
+    font-size: 1rem;
+  }
+
+  .hiv-costs .hiv-costs-label {
+    font-weight: 600;
+  }
+
+  .hiv-costs .hiv-costs-description,
+  .hiv-costs .hiv-costs-share {
+    margin: 0.3rem 0 0;
+    color: var(--hiv-costs-navy);
+    font-size: 0.9rem;
+  }
+
+  .hiv-costs-amount {
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hiv-costs .hiv-costs-note {
+    margin: 1.75rem 0 0;
+    color: var(--hiv-costs-navy);
+    font-size: 0.85rem;
+    text-align: left;
+    overflow-wrap: break-word;
+  }
+
+  @media (max-width: 480px) {
+    .hiv-costs {
+      padding: 1rem;
+    }
+
+    .hiv-costs .hiv-costs-title {
+      font-size: 1.2rem;
+    }
+
+    .hiv-costs .hiv-costs-total {
+      font-size: 2rem;
+    }
+
+    .hiv-costs-row {
+      grid-template-columns: 0.8rem minmax(0, 1fr);
+    }
+
+    .hiv-costs-amount {
+      grid-column: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.3rem 0.75rem;
+      text-align: left;
+    }
+
+    .hiv-costs .hiv-costs-share {
+      margin: 0;
+    }
+  }
+</style>
