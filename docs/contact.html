@@ -222,42 +222,49 @@ window.Quarto = {
 <p>Please fill out the form below to get in touch.</p>
 <p><span style="color: #DE2221; font-size: 0.9rem;">* indicates required field</span></p>
 
-<form action="https://formsubmit.co/ayel.batac@gmail.com" method="POST" id="contact-form" style="width: 100%; max-width: 600px; margin-top: 2rem; padding: 2rem; background-color: #f9f9f9; border-radius: 0; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+<form action="https://formsubmit.app/f/z3tabup538" method="POST" id="contact-form" style="width: 100%; max-width: 600px; margin-top: 2rem; padding: 2rem; background-color: #f9f9f9; border-radius: 0; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
 
-  <!-- FormSubmit Config -->
-  <input type="hidden" name="_next" value="https://ayelbatac.github.io/thank-you">
-  <input type="hidden" name="_autoresponse" value="Thank you for reaching out. I have received your message and will get back to you within 24–48 hours.">
-  <input type="hidden" name="_captcha" value="true">
+  <!-- Recipient address is configured in FormSubmit.app; visitor autoresponses are disabled. -->
+  <input type="hidden" name="_redirect" value="https://ayelbatac.github.io/thank-you">
+  <input type="hidden" name="_subject" value="New message from the Ayel Batac website">
+  <input type="hidden" name="_ts" value="">
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
 
   <!-- First Name and Last Name -->
-  <div style="display: flex; gap: 1rem;">
+  <div class="contact-name-row" style="display: flex; gap: 1rem;">
     <div style="flex: 1;">
       <label for="first-name" style="font-weight: bold; color: #1B153E;">First Name <span style="color: #DE2221;">*</span></label><br>
-      <input type="text" id="first-name" name="First Name" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
+      <input type="text" id="first-name" name="First Name" autocomplete="given-name" maxlength="100" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
     </div>
     <div style="flex: 1;">
       <label for="last-name" style="font-weight: bold; color: #1B153E;">Last Name <span style="color: #DE2221;">*</span></label><br>
-      <input type="text" id="last-name" name="Last Name" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
+      <input type="text" id="last-name" name="Last Name" autocomplete="family-name" maxlength="100" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
     </div>
   </div>
 
   <!-- Email -->
   <div style="margin-top: 1.5rem;">
     <label for="email" style="font-weight: bold; color: #1B153E;">Email <span style="color: #DE2221;">*</span></label><br>
-    <input type="email" id="email" name="email" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
+    <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
   </div>
 
   <!-- Subject -->
   <div style="margin-top: 1.5rem;">
     <label for="subject" style="font-weight: bold; color: #1B153E;">Subject <span style="color: #DE2221;">*</span></label><br>
-    <input type="text" id="subject" name="Subject" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
+    <input type="text" id="subject" name="subject" maxlength="200" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem;">
   </div>
 
   <!-- Message -->
   <div style="margin-top: 1.5rem;">
     <label for="message" style="font-weight: bold; color: #1B153E;">Message <span style="color: #DE2221;">*</span></label><br>
-    <textarea id="message" name="Message" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem; min-height: 150px;"></textarea>
+    <textarea id="message" name="message" maxlength="5000" required="" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0; margin-top: 0.5rem; min-height: 150px;"></textarea>
   </div>
+
+  <!-- reCAPTCHA v2 is enabled in FormSubmit.app. Only the public site key appears here. -->
+  <div class="contact-captcha">
+    <div class="g-recaptcha" data-sitekey="6LepT0YuAAAAAFEE3MMmd9Z1AwU2QMR31Zl7w6yv" data-size="compact" data-theme="light"></div>
+  </div>
+  <noscript><p>Please enable JavaScript to complete the security check and send your message.</p></noscript>
 
   <!-- Submit -->
   <div style="margin-top: 2rem; text-align: center;">
@@ -266,32 +273,196 @@ window.Quarto = {
     </button>
   </div>
 
+  <p class="contact-privacy">
+    <strong>Privacy:</strong> I use the information you provide to respond to your enquiry.
+    FormSubmit.app processes and stores submissions, and Google reCAPTCHA helps prevent spam.
+    Read <a href="https://formsubmit.app/legal/privacy" target="_blank" rel="noopener noreferrer">FormSubmit’s privacy policy</a>
+    and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy</a>.
+  </p>
+
   <!-- Status Message -->
-  <p id="form-status" style="text-align:center; margin-top:1rem; color:#1B153E;"></p>
+  <p id="form-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1" style="text-align:center; margin-top:1rem; color:#1B153E;"></p>
 
 </form>
 
+<style>
+#contact-form,
+#contact-form input,
+#contact-form textarea {
+  box-sizing: border-box;
+}
+
+#contact-form .contact-name-row > div {
+  min-width: 0;
+}
+
+#contact-form textarea {
+  resize: vertical;
+}
+
+#contact-form .contact-captcha {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+#contact-form .contact-privacy {
+  margin: 1.5rem 0 0;
+  color: #1B153E;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+#contact-form .contact-privacy strong {
+  font-weight: 600;
+}
+
+#contact-form .contact-privacy a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  text-underline-offset: 0.15em;
+}
+
+#contact-form .contact-privacy a:hover,
+#contact-form .contact-privacy a:focus-visible {
+  color: #DE2221;
+}
+
+#contact-form .contact-privacy a:focus-visible {
+  outline: 2px solid #1B153E;
+  outline-offset: 3px;
+}
+
+#contact-form button:disabled {
+  cursor: wait !important;
+  opacity: 0.7;
+}
+
+#contact-form button:focus-visible {
+  outline: 2px solid #1B153E;
+  outline-offset: 4px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #contact-form button:not(:disabled):hover {
+    background-color: #DE2221 !important;
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 575.98px) {
+  #contact-form {
+    padding: 1.25rem !important;
+  }
+
+  #contact-form .contact-name-row {
+    flex-direction: column;
+  }
+
+  #contact-form input,
+  #contact-form textarea {
+    font-size: max(1rem, 16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #contact-form button {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+</style>
+
+<script src="https://www.google.com/recaptcha/api.js" async="" defer=""></script>
 <script>
-// Hover effect
-const submitButton = document.querySelector('#contact-form button');
-submitButton.addEventListener('mouseover', function() {
-  this.style.backgroundColor = '#DE2221';
-  this.style.transform = 'scale(1.05)';
-});
-submitButton.addEventListener('mouseout', function() {
-  this.style.backgroundColor = '#1B153E';
-  this.style.transform = 'scale(1)';
-});
+(() => {
+  const form = document.getElementById('contact-form');
+  const submitButton = form.querySelector('button[type="submit"]');
+  const status = document.getElementById('form-status');
+  const thankYouUrl = form.querySelector('input[name="_redirect"]').value;
+  const timestamp = form.querySelector('input[name="_ts"]');
+  timestamp.value = String(Date.now());
+  let sending = false;
 
-// Prevent multiple submissions + show feedback
-const form = document.getElementById('contact-form');
-const status = document.getElementById('form-status');
+  function showError(message) {
+    status.textContent = message;
+    status.focus();
+  }
 
-form.addEventListener('submit', function() {
-  submitButton.disabled = true;
-  submitButton.innerText = 'Sending...';
-  status.innerText = 'Please wait, your message is being sent...';
-});
+  function restoreButton() {
+    sending = false;
+    submitButton.disabled = false;
+    submitButton.textContent = 'Send message';
+    form.removeAttribute('aria-busy');
+  }
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (sending || !form.reportValidity()) return;
+
+    const captcha = form.querySelector('[name="g-recaptcha-response"]');
+    if (!captcha) {
+      showError('The security check could not load. Please refresh the page and try again.');
+      return;
+    }
+    if (!captcha.value.trim()) {
+      showError('Please complete the security check before sending your message.');
+      return;
+    }
+
+    const data = new FormData(form);
+    // Redirect in JavaScript only after the service confirms success.
+    data.delete('_redirect');
+    sending = true;
+    submitButton.disabled = true;
+    submitButton.textContent = 'Sending...';
+    form.setAttribute('aria-busy', 'true');
+    status.textContent = 'Please wait, your message is being sent...';
+
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 30000);
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: data,
+        signal: controller.signal
+      });
+      const result = await response.json();
+      if (!response.ok || result?.ok !== true) {
+        const messages = {
+          captcha_failed: 'Please complete the security check again and retry.',
+          rate_limited: 'Too many attempts were received. Please wait a few minutes before trying again.'
+        };
+        showError(messages[result?.error?.code] || 'Your message was not accepted. Your text is still here. Please try again later.');
+      } else {
+        status.textContent = 'Your message has been sent. Opening the confirmation page...';
+        window.location.assign(thankYouUrl);
+        return;
+      }
+    } catch {
+      showError('We could not confirm whether your message was sent. Your text is still here. Check your connection and try again if needed; retrying may send a duplicate.');
+    } finally {
+      window.clearTimeout(timeout);
+    }
+
+    restoreButton();
+    // A failed attempt may consume the token. Preserve the visitor's other fields.
+    window.grecaptcha?.reset?.();
+  });
+
+  // Restore the button when a visitor returns using the browser's Back button.
+  window.addEventListener('pageshow', (event) => {
+    restoreButton();
+    status.textContent = '';
+    if (event.persisted && form.querySelector('[name="g-recaptcha-response"]')) {
+      window.grecaptcha?.reset?.();
+    }
+  });
+})();
 </script>
 
 <p><span class="math inline">\(~\)</span></p>
